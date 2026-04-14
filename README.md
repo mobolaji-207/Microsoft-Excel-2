@@ -43,7 +43,7 @@ I am a detail-oriented Data Analyst with a Bachelor’s degree in Business and E
   
 * **Academic Background:** Graduated with a 3.25/5.0 CGPA, focusing on the intersection of business operations and data-driven decision-making.
 
-  * **Certifications:** IBM Data Analyst Professional Certificate | Bsc. in Business Administration.
+* **Certifications:** IBM Data Analyst Professional Certificate | Bsc. in Business Administration.
   
 * **Technical Toolkit:** * Data Manipulation: Python (Pandas), SQL, and Advanced Excel.
 
