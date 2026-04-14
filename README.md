@@ -13,7 +13,7 @@ This project focuses on analyzing the automotive market, specifically looking at
 ## 📂 Repository Content
 This repository contains a comprehensive, multi-project analytical workbook designed to demonstrate versatile data handling and visualization skills.
 
-*`Car_Sales_Kaggle_DV0130EN_Lab3_Start.xlsx`: The core project file. This workbook is organized into specialized sheets:
+* `Car_Sales_Kaggle_DV0130EN_Lab3_Start.xlsx`: The core project file. This workbook is organized into specialized sheets:
 
 * Sheet 1: Sales & Dealer Performance – Analyzes regional productivity and profit trends (2018-2019).
 
