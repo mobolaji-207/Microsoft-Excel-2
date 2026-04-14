@@ -10,6 +10,17 @@ This project focuses on analyzing the automotive market, specifically looking at
 
 * **KPI Development:** Created custom metrics for "Retention %" and "Power Perf Factor" to evaluate brand health.
 
+## 📂 Repository Content
+This repository contains a comprehensive, multi-project analytical workbook designed to demonstrate versatile data handling and visualization skills.
+
+*`Car_Sales_Kaggle_DV0130EN_Lab3_Start.xlsx`: The core project file. This workbook is organized into specialized sheets:
+
+* Sheet 1: Sales & Dealer Performance – Analyzes regional productivity and profit trends (2018-2019).
+
+* Sheet 2: Automotive Market Analysis – Evaluates vehicle depreciation, price-to-resale ratios, and performance factors.
+
+* Sheet 3: Data Cleaning & Logic – Contains the background processing and pivot structures used to generate the dashboards.
+
 ## 🔍 Key Insights & Findings
  **1. Price vs. Resale Value (German Manufacturers)**
 * High-End Retention: Porsche leads the luxury segment with the highest average price and strongest resale value (~$56.5k), demonstrating high brand equity.
