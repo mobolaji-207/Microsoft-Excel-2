@@ -1,4 +1,4 @@
-# Automotive Market Analysis & Vehicle Performance Dashboard
+# Automotive Market & Retention Analysis 
 
 ## 📊 Project Overview
 This project focuses on analyzing the automotive market, specifically looking at vehicle performance metrics, sales distribution, and value retention across various manufacturers (with a focus on German and Japanese brands). I developed an interactive dashboard to help stakeholders visualize the relationship between a vehicle's initial price and its long-term resale value.
